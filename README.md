@@ -1,4 +1,4 @@
-## Utkarsh Kumar
+## Utkarsha Kumar
 
 Product leader at Deloitte Digital. I work on enterprise B2B commerce platforms and GenAI adoption. Outside of work I build macOS tools — mostly things I couldn't find elsewhere.
 
