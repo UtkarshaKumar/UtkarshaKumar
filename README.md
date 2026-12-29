@@ -1,6 +1,6 @@
 # Utkarsha Kumar
 
-Senior Product Manager in B2B commerce, based in Bengaluru. 13 years in enterprise software, from engineering to product. The work sits where commerce, platforms and AI meet: how businesses buy online, platforms that serve many markets, marketplaces, and AI in product work.
+Senior Product Manager in Commerce & AI space. 13 years in enterprise software, from engineering to product. The work sits where commerce, platforms and AI meet: how businesses buy online, platforms that serve many markets, marketplaces, and AI in product work.
 
 Outside work, the builds are small tools that should exist but don't, mostly AI agents and macOS apps.
 
